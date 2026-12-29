@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game World Waris</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#090711;
+ color:white;
+ font-family:Tahoma,Arial,sans-serif;
+}
+header{
+ background:#171025;
+ padding:22px 6%;
+ border-bottom:2px solid #a855f7;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+.logo{font-size:24px;font-weight:bold;color:#c084fc}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{
+ text-align:center;
+ padding:75px 15px;
+ background:linear-gradient(135deg,#321052,#090711 75%);
+}
+.hero h1{font-size:38px;color:#d8b4fe}
+.hero p{color:#ddd;line-height:2}
+.btn{
+ display:inline-block;
+ background:#9333ea;
+ color:white;
+ padding:13px 23px;
+ border-radius:9px;
+ text-decoration:none;
+ margin-top:15px;
+}
+.container{max-width:1100px;margin:auto;padding:30px 18px}
+h2{color:#c084fc;border-right:4px solid #a855f7;padding-right:12px}
+.games{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+.card{
+ background:#191326;
+ border:1px solid #43245c;
+ border-radius:14px;
+ overflow:hidden;
+}
+.card img{width:100%;height:160px;object-fit:cover}
+.card div{padding:16px}
+.card h3{color:#d8b4fe}
+.card p{color:#ccc;line-height:1.8;font-size:14px}
+footer{
+ background:#171025;
+ padding:25px;
+ text-align:center;
+ color:#aaa;
+ margin-top:35px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">🎮 GAME WORLD WARIS</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#games">بازی‌ها</a>
+  <a href="#about">درباره ما</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1>به دنیای بازی‌ها خوش آمدید!</h1>
+ <p>دنیای بزرگ GTA و Red Dead Redemption</p>
+ <p>اخبار، معرفی، تصاویر و اطلاعات بازی‌های محبوب</p>
+ <a class="btn" href="#games">مشاهده بازی‌ها</a>
+</section>
+
+<main class="container" id="games">
+ <h2>🔥 بازی‌های محبوب</h2>
+ <div class="games">
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700" alt="GTA">
+   <div>
+    <h3>GTA V</h3>
+    <p>ماجراجویی در شهر بزرگ، رانندگی و مأموریت‌های هیجان‌انگیز.</p>
+   </div>
+  </article>
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700" alt="GTA San Andreas">
+   <div>
+    <h3>GTA San Andreas</h3>
+    <p>با CJ وارد دنیای هیجان‌انگیز سن آندریاس شوید.</p>
+   </div>
+  </article>
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700" alt="Red Dead">
+   <div>
+    <h3>Red Dead Redemption 2</h3>
+    <p>به غرب وحشی بروید و ماجراهای آرتور مورگان را تجربه کنید.</p>
+   </div>
+  </article>
+
+  <article class="card">
+   <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=700" alt="Red Dead Redemption">
+   <div>
+    <h3>Red Dead Redemption 1</h3>
+    <p>با جان مارستون در دنیای غرب وحشی ماجراجویی کنید.</p>
+   </div>
+  </article>
+
+ </div>
+</main>
+
+<section class="container" id="about">
+ <h2>درباره Game World Waris</h2>
+ <p style="line-height:2;color:#ccc">
+ Game World Waris یک سایت معرفی بازی‌های ویدیویی است.
+ هدف ما معرفی بازی‌های GTA و Red Dead Redemption
+ و به اشتراک گذاشتن اطلاعات جذاب دنیای گیمینگ است.
+ </p>
+</section>
+
+<footer>
+ <p>© 2026 Game World Waris</p>
+ <p>ساخته شده با ❤️ برای علاقه‌مندان بازی</p>
+</footer>
+
+</body>
+</html>
